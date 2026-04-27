@@ -1,0 +1,21 @@
+// Objetos são coleções de propriedades, onde cada propriedade é uma associação entre um nome (chave) e um valor. Eles são usados para armazenar dados e funcionalidades relacionados em uma única estrutura.
+
+// Criando um objeto
+let pessoa = {
+  nome: "Agnelo Lima",
+  idaede: 30,
+  profissao: "Desenvolvedor",
+  taTrabahando: true,
+  saudacao: function () {
+    console.log("Olá, meu nome é " + this.nome);
+  },
+};
+
+// Acessando propriedades
+console.log(pessoa.nome); // acessando a propriedade 'nome'
+console.log(pessoa.idade); // acessando a propriedade 'idade'
+console.log(pessoa.profissao); // acessando a propriedade 'profissao'
+console.log(pessoa.taTrabahando); // acessando a propriedade 'taTrabahando'
+console.log(pessoa); // aecssando o objeto completo
+
+pessoa.saudacao(); // chamando o método 'saudacao'
