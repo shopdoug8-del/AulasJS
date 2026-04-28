@@ -1,7 +1,7 @@
 // Estruturas condicionais em JavaScript
-// if, else if, else
+//if, else if, else,
 
-// Exemplo 1: Verificar se um número é positivo, negativo ou zero
+// exemplo 1 Verificar se um número é positivo, negativo ou zero
 let numero = 2;
 
 if (numero > 0) {
@@ -12,10 +12,9 @@ if (numero > 0) {
   console.log("O número é zero.");
 }
 
-console.log("numero");
-
-// Exemplo 2: Verificar se uma pessoa é maior de idade
+// exemplo 2 Verificar se uma pessoa é maior de idade
 let idade = 18;
+
 if (idade < 18) {
   console.log("A pessoa é menor de idade.");
 } else if (idade >= 18 && idade < 65) {
@@ -23,4 +22,3 @@ if (idade < 18) {
 } else {
   console.log("A pessoa é idosa.");
 }
-console.log("idade");

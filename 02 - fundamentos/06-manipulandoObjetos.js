@@ -13,7 +13,7 @@ let pessoa = {
 pessoa.idade = 31;
 pessoa.profissao = "Engenheiro de Software";
 
-console.log(pesssoa);
+console.log(pessoa);
 
 // Adicionando novas propriedades
 pessoa.cidade = "Arapiraca";
