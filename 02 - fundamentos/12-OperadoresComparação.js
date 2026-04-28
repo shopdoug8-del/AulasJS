@@ -46,3 +46,9 @@ console.log("menor que (<)");
 console.log(5 < 5);
 console.log(5 < 10);
 console.log(5 < 10);
+
+//menor ou igual (>=)
+console.log("maior ou igual (>=)");
+console.log(5 <= "5");
+console.log(5 <= 5);
+console.log(5 <= 10);
