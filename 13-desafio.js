@@ -34,8 +34,20 @@ console.log(nomeDia);
 
 let numero = 5;
 
-if (numero > 10 && numero < 20) {
+if (numero >= 10 && numero <= 20) {
   console.log("O número está entre 10 e 20.");
+} else if (numero === 5) {
+  console.log("O número é igual a 5.");
 } else {
-  console.log("O número não está entre 10 e 20.");
+  console.log("Seu número é NADA.");
+}
+
+//desafio 3
+let nome = "agnelo";
+let sobrenome = "lima";
+
+if (nome === sobrenome) {
+  console.log("Os nomes são iguais.");
+} else {
+  console.log("Os nomes são diferentes.");
 }
